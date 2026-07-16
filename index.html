@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Club Registration - SMKN 4 Palangka Raya</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 600px; margin: 20px auto; padding: 20px; background-color: #f4f4f9; }
+        form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; box-sizing: border-box; }
+        button { margin-top: 20px; width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        .wa-link { display: block; margin-top: 20px; text-align: center; color: #25d366; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h2>English Club Registration</h2>
+    <p>SMK Negeri 4 Palangka Raya</p>
+
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Class</label>
+        <input type="text" name="class" required>
+
+        <label>Origin School (SMP)</label>
+        <input type="text" name="origin_school" required>
+
+        <label>WhatsApp Number</label>
+        <input type="tel" name="whatsapp" required>
+
+        <label>What do you want to learn?</label>
+        <select name="focus_area">
+            <option value="speaking">Speaking</option>
+            <option value="writing">Writing</option>
+            <option value="listening">Listening</option>
+            <option value="grammar">Grammar</option>
+            <option value="confidence">Confidence Building</option>
+            <option value="competition">Joining Competitions</option>
+            <option value="other">Others</option>
+        </select>
+
+        <label>Motivation</label>
+        <textarea name="motivation" rows="4" required></textarea>
+
+        <button type="submit">Submit Registration</button>
+    </form>
+
+    <a href="https://chat.whatsapp.com/FV90yLtHCiD0PSQMaCbYJk?s=sh&p=i&ilr=4&amv=0" class="wa-link" target="_blank">
+        Click here to join the WhatsApp Group
+    </a>
+
+</body>
+</html>
